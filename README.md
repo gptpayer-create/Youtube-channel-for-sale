@@ -1,44 +1,41 @@
-# Youtube-channel-for-sale
-
 # GeoX: YouTube Channel For Sale
 
-A one-page website to sell the GeoX YouTube channel (https://youtube.com/@geox180).
+**Maps. Facts. World.**
 
-## What's inside
+GeoX is a YouTube channel about maps, facts and world data. It is now for sale.
 
-- Hero with price ($500 → $55, 89% off)
-- Channel stats and Studio screenshot
-- Banner, what's included, how it works
-- Payment methods: UPI and PayPal
-- Offer form that opens Gmail
-- Floating WhatsApp and Instagram buttons
+Channel: https://youtube.com/@geox180
 
-## Files
+## Price
 
-- `geox-sale.html`: the whole website in one file. Video, images and logos are already inside it.
+~~$500~~ **$55** (89% off)
 
-## Run it
+## Channel stats
 
-Open `geox-sale.html` in any browser. No install needed.
-
-## Edit it
-
-Open the file in a text editor and search for:
-
-| What to change | Search for |
+| | |
 | --- | --- |
-| Email for offers | `CONFIG` → `email` |
-| Stats, monetization, price rows | `CONFIG` → `tiles` / `rows` |
-| Hero price | `class="price"` |
-| WhatsApp number | `wa.me/` |
-| Instagram | `instagram.com/` |
+| Lifetime views | 1 crore (1.0Cr) |
+| Watch time | 12.5K hours |
+| Subscribers gained | +1.9K |
+| Videos | 138 |
+| Monetization | Not monetized |
+
+Stats are from YouTube Studio (23 Feb 2026 to 14 Dec 2026).
+
+## What you get
+
+- The GeoX channel and its 138 videos
+- GeoX name, logo and tagline
+
+## How to buy
+
+1. Send your offer using the form on the website
+2. Pay by UPI or PayPal
+3. Get the channel
 
 ## Contact
 
 - Email: geox181@gmail.com
 - WhatsApp: +91 91233 42629
 - Instagram: @geox180
-
-## Credits
-
-WhatsApp and Instagram icons: Font Awesome Free (CC BY 4.0).
+- 
